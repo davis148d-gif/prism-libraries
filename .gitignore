@@ -1,98 +1,118 @@
 # ==========================================
-# OS & IDE / Editor Files
-# ==========================================
-.DS_Store
-Thumbs.db
-desktop.ini
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# ==========================================
-# Environment & Secrets
+# GENERAL, OS, & SECRETS
 # ==========================================
 .env
 .env.*
 !.env.example
-*.pem
-*.key
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+desktop.ini
 
 # ==========================================
-# Python
+# IDEs & EDITORS (VS Code, JetBrains, Visual Studio)
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vs/
+
+# ==========================================
+# PYTHON
 # ==========================================
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-venv/
-.venv/
-env/
-ENV/
 build/
+develop-eggs/
 dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
 .pytest_cache/
-.mypy_cache/
 .coverage
 htmlcov/
 
 # ==========================================
-# JavaScript / TypeScript / HTML / CSS
+# JAVASCRIPT, TYPESCRIPT, HTML & CSS BUILD TOOLS
 # ==========================================
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+.npm
+.yarn/
+.pnp.*
 .next/
 .nuxt/
 out/
 .cache/
 .parcel-cache/
+.turbo/
 *.tsbuildinfo
-.eslintcache
+.sass-cache/
+*.css.map
+*.js.map
 
 # ==========================================
-# C / C++
+# C & C++
 # ==========================================
 *.d
+*.slo
+*.lo
 *.o
 *.obj
-*.ko
-*.elf
-*.ilk
-*.map
-*.exp
-*.lib
-*.a
-*.la
-*.lo
-*.dll
+*.gch
+*.pch
 *.dylib
+*.dll
+*.mod
+*.smod
+*.lai
+*.la
+*.a
+*.lib
 *.exe
 *.out
 *.app
+cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
-cmake-build-*/
 
 # ==========================================
 # C# / .NET
 # ==========================================
 [Bb]in/
 [Oo]bj/
-[Dd]ebug/
-[Rr]elease/
-x64/
-x86/
-.vs/
+[Ll]og/
+[Ll]ogs/
 *.user
-*.suo
 *.userosscache
-*.sln.docstates
+*.userprefs
 *.nupkg
 *.snupkg
 project.lock.json
@@ -100,10 +120,9 @@ project.fragment.lock.json
 artifacts/
 
 # ==========================================
-# Java
+# JAVA
 # ==========================================
 *.class
-*.log
 *.ctxt
 .mtj.tmp/
 *.jar
@@ -117,4 +136,3 @@ hs_err_pid*
 replay_pid*
 target/
 .gradle/
-build/
